@@ -505,6 +505,7 @@ function AppContent() {
               </>
             )}
           </ScrollView>
+          <Text style={styles.footerText}>shivenvrm</Text>
         </View>
       )}
     </View>
