@@ -1,4 +1,4 @@
-package com.calculator
+package com.shivenvrm.calculator
 
 import android.app.Application
 import com.facebook.react.PackageList
